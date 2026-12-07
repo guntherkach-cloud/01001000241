@@ -1,0 +1,19 @@
+{
+  "name": "yalvach-gonullu-role",
+  "version": "1.0.0",
+  "description": "Yalvach gönüllü röle sunucusu (sade sürüm: yalnızca mesajlaşma, ön anahtarlar, oylar, canlı aktarım)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.17.0"
+  },
+  "optionalDependencies": {
+    "@aws-sdk/client-s3": "^3.600.0",
+    "@aws-sdk/s3-request-presigner": "^3.600.0"
+  }
+}
